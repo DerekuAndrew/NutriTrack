@@ -1,0 +1,293 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NutriTrack</title>
+
+  <!-- Fuente -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* Base */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: #f7fbf8;
+      color: #18382d;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    section {
+      padding: 70px 20px;
+    }
+
+    .contenedor {
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    /* Navegacion */
+    nav {
+      background: white;
+      border-bottom: 1px solid #dce8df;
+      padding: 16px 20px;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: 800;
+    }
+
+    .logo span {
+      color: #16a34a;
+    }
+
+    .menu {
+      display: flex;
+      gap: 22px;
+      font-weight: 700;
+    }
+
+    /* Portada */
+    .hero {
+      min-height: 520px;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      color: white;
+      background:
+        linear-gradient(rgba(20, 56, 45, .55), rgba(20, 56, 45, .55)),
+        linear-gradient(135deg, #0f5132 0%, #16a34a 45%, #c7f9d4 100%);
+    }
+
+    .hero h1 {
+      max-width: 760px;
+      margin: auto;
+      font-size: 54px;
+      line-height: 1.05;
+    }
+
+    .hero p {
+      max-width: 620px;
+      margin: 22px auto 30px;
+      font-size: 20px;
+    }
+
+    .boton {
+      display: inline-block;
+      background: #16a34a;
+      color: white;
+      padding: 14px 28px;
+      border-radius: 30px;
+      font-weight: 800;
+    }
+
+    /* Titulos */
+    .titulo {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .titulo h2 {
+      font-size: 38px;
+      margin-bottom: 10px;
+    }
+
+    .titulo span {
+      color: #16a34a;
+    }
+
+    .titulo p {
+      color: #5e746a;
+      font-size: 18px;
+    }
+
+    /* Tarjetas */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid #dce8df;
+      border-radius: 14px;
+      padding: 24px;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      font-size: 22px;
+    }
+
+    .card p {
+      color: #65796f;
+      line-height: 1.5;
+    }
+
+    /* Progreso */
+    .progreso {
+      background: #edf7ef;
+    }
+
+    .barra {
+      height: 10px;
+      margin: 14px 0;
+      background: #d8e6dd;
+      border-radius: 20px;
+      overflow: hidden;
+    }
+
+    .barra div {
+      height: 100%;
+      background: #16a34a;
+    }
+
+    /* Footer */
+    footer {
+      background: #18382d;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    footer p {
+      color: #c9d8d0;
+      margin-top: 8px;
+    }
+
+    /* Movil */
+    @media (max-width: 750px) {
+      .menu {
+        display: none;
+      }
+
+      .hero h1 {
+        font-size: 38px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Menu superior -->
+  <nav>
+    <div class="nav">
+      <div class="logo">Nutri<span>Track</span></div>
+
+      <div class="menu">
+        <a href="#inicio">Inicio</a>
+        <a href="#funciones">Funciones</a>
+        <a href="#progreso">Progreso</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Portada -->
+  <section id="inicio" class="hero">
+    <div class="contenedor">
+      <h1>Controla tu alimentacion con NutriTrack</h1>
+
+      <p>
+        Registra tus comidas y revisa tu progreso nutricional de forma sencilla.
+      </p>
+
+      <a class="boton" href="#funciones">Comenzar</a>
+    </div>
+  </section>
+
+  <!-- Funciones -->
+  <section id="funciones">
+    <div class="contenedor">
+      <div class="titulo">
+        <h2>Funciones <span>principales</span></h2>
+        <p>Un resumen simple de lo que ofrece la app.</p>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Registro de comidas</h3>
+          <p>Guarda tus desayunos, comidas, cenas y snacks.</p>
+        </div>
+
+        <div class="card">
+          <h3>Control nutricional</h3>
+          <p>Consulta calorias, proteinas y carbohidratos diarios.</p>
+        </div>
+
+        <div class="card">
+          <h3>Seguimiento</h3>
+          <p>Revisa tus avances y comparte datos con tu nutriologo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Progreso -->
+  <section id="progreso" class="progreso">
+    <div class="contenedor">
+      <div class="titulo">
+        <h2>Progreso diario</h2>
+        <p>Ejemplo basico del panel principal.</p>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Calorias</h3>
+          <p>1,845 kcal</p>
+          <div class="barra">
+            <div style="width: 84%;"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Proteinas</h3>
+          <p>92 g</p>
+          <div class="barra">
+            <div style="width: 77%;"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Carbohidratos</h3>
+          <p>210 g</p>
+          <div class="barra">
+            <div style="width: 84%;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pie de pagina -->
+  <footer>
+    <h3>NutriTrack</h3>
+    <p>Todavia es un boceto, va a quedar facha :D</p>
+  </footer>
+</body>
+</html>
+
